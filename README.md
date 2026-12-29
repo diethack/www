@@ -1,6 +1,6 @@
 # Diethack Homepage
 
-Homepage build automation for [diethack](http://www.diethack.org).
+Build the [site files](https://github.com/diethack/diethack.github.io).
 This is a reproducible build: all dependencies versions are frozen.
 Among other things, it builds the example diet reports using the actual
 library code, so it can be used as a reference when building
