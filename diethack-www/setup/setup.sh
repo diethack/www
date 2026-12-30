@@ -26,7 +26,7 @@ snapshot 2014/12/28
 pacman -Syyuu --noconfirm
 
 snapshot 2014/12/29
-pacman -Sy --noconfirm pacman
+pacman -Syy --noconfirm pacman
 pacman-db-upgrade
 pacman -Syyuu --noconfirm
 
